@@ -15,7 +15,7 @@ export const STARTER_PROMPTS: StartScreenPrompt[] = [
 
 export const PLACEHOLDER_INPUT = "Escribe algo...";
 
-export const GREETING = "Presiona "Empezar" o escríbelo para iniciar. ";
+export const GREETING = "Presiona Empezar o escríbelo para iniciar";
 
 export const getThemeConfig = (theme: ColorScheme): ThemeOption => ({
   color: {
